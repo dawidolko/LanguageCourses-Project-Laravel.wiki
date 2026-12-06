@@ -1,80 +1,40 @@
-# LanguageCourses Project Laravel
+# Language Courses
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/LanguageCourses-Project-Laravel/Build.yml?label=build&logo=github)](https://github.com/dawidolko/LanguageCourses-Project-Laravel/actions)
-[![License](https://img.shields.io/github/license/dawidolko/LanguageCourses-Project-Laravel)](https://github.com/dawidolko/LanguageCourses-Project-Laravel/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/LanguageCourses-Project-Laravel?style=social)](https://github.com/dawidolko/LanguageCourses-Project-Laravel/stargazers)
+Language Courses is a course enrolment platform built with Laravel and Blade. Visitors browse the course offer and open a course to see its lessons and teacher. A signed-in user adds courses to a basket with a chosen start date; checkout turns the basket into enrolments stored against the user, each with a lesson date and a status.
 
-## Overview
+An admin area behind an `IsAdmin` middleware manages courses, lessons, teachers, users and enrolments.
 
-A comprehensive language learning platform built with Laravel framework, featuring course management, student enrollment, progress tracking, and interactive learning materials. This full-stack application provides a complete e-learning solution for language schools and individual tutors.
+**Video demo:** [YouTube walkthrough](https://youtu.be/Rjnw00AN1Xw)
 
-### Key Features
+## Features
 
-- 📚 **Course Management** - Create and manage language courses
-- 👨‍🎓 **Student Enrollment** - Registration and course booking system
-- 📊 **Progress Tracking** - Monitor student learning progress
-- 🎯 **Interactive Lessons** - Engaging learning materials
-- 👥 **User Roles** - Admin, teacher, and student permissions
-- 💳 **Payment Integration** - Secure course payment processing
-- 📱 **Responsive Design** - Optimized for all devices
-- 🔐 **Authentication** - Secure login and user management
+- Course catalogue and course page with lessons and teacher
+- Session basket with a start date per course (today up to six months ahead)
+- Checkout that creates an `Enrollment` per course (status `pending`, `approved` or `completed`) linked to lessons
+- User profile with avatar upload, name change and password change
+- Admin area: users, courses, lessons, teachers, enrolments (edit and delete)
+- Generated `sitemap.xml` and `robots.txt`
+- Docker setup in `.tools/docker`
+- An accessibility panel on every page (text size, contrast, font, motion)
 
-## Technology Stack
+## Tech stack
 
-- **Laravel** - PHP framework
-- **MySQL** - Database management
-- **Blade** - Templating engine
-- **JavaScript** - Frontend interactivity
-- **CSS3** - Styling and layout
-- **Bootstrap** - UI components
+| Part | Technology |
+| --- | --- |
+| Backend | PHP ^8.2, Laravel ^12.0 (lockfile: 12.x), Blade views |
+| Frontend build | Vite 7, laravel-vite-plugin, axios |
+| Database | MySQL (default connection in `.env.example`) |
+| Tests | PHPUnit 11 |
+| Local stack | Docker Compose (PHP-FPM + Nginx, MySQL 8, Redis, phpMyAdmin) |
 
-## Project Structure
+## Pages
 
-```
-LanguageCourses-Project-Laravel/
-├── app/
-│   ├── Http/
-│   ├── Models/
-│   └── Services/
-├── resources/
-│   ├── views/
-│   ├── js/
-│   └── css/
-├── database/
-├── routes/
-└── README.md
-```
-
-## Quick Start
-
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/LanguageCourses-Project-Laravel.git
-
-# Navigate to project
-cd LanguageCourses-Project-Laravel
-
-# Install dependencies
-composer install
-
-# Copy environment file
-cp .env.example .env
-
-# Generate application key
-php artisan key:generate
-
-# Run migrations
-php artisan migrate
-
-# Start development server
-php artisan serve
-```
-
-## Author
-
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
+- [[Getting Started|Getting-Started]]
+- [[Architecture]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+Application code: MIT, see [LICENSE](https://github.com/dawidolko/LanguageCourses-Project-Laravel/blob/main/LICENSE). Course flag images (Wikimedia Commons, public domain) and fonts are listed in [CREDITS.md](https://github.com/dawidolko/LanguageCourses-Project-Laravel/blob/main/CREDITS.md).
