@@ -2,11 +2,11 @@
 
 ### Which Laravel version is it?
 
-`composer.json` requires `laravel/framework ^12.0` and the lockfile resolves to 12.x. The README badge says Laravel 11.
+`composer.json` requires `laravel/framework ^12.0` and the lockfile resolves to 12.x.
 
 ### Can I fill the basket without an account?
 
-No. The README says browsing the basket does not need an account, but every `/cart` route sits inside the `auth` middleware group in `routes/web.php`. Sign in first.
+No. Every `/cart` route sits inside the `auth` middleware group in `routes/web.php`. Sign in first.
 
 ### Why does checkout reject my basket?
 
