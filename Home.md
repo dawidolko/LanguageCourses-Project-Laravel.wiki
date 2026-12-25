@@ -1,5 +1,7 @@
 # Language Courses
 
+![Language Courses: a picture of the project above a band with its logo, its name and languagecourses.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/LanguageCourses-Project-Laravel/images/banner.jpg)
+
 Language Courses is a course enrolment platform built with Laravel and Blade. Visitors browse the course offer and open a course to see its lessons and teacher. A signed-in user adds courses to a basket with a chosen start date; checkout turns the basket into enrolments stored against the user, each with a lesson date and a status.
 
 An admin area behind an `IsAdmin` middleware manages courses, lessons, teachers, users and enrolments.
